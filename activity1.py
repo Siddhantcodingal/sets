@@ -1,0 +1,10 @@
+set1={1,6,8,4,5,4,1,6,4}
+print(set1)
+set2={1,5,"hello",5.6,True}
+print(set2)
+set3=set([1,3,1,2,5,0,9,2])
+print(set3)
+set1.remove(6)
+print(set1)
+set1.pop()
+print(set1)
